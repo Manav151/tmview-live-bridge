@@ -1,0 +1,19 @@
+[project]
+name = "tmview-live-bridge"
+version = "0.1.0"
+description = "Live trademark search proxy bridge over TMview"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1.0",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

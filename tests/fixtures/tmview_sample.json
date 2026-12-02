@@ -1,0 +1,452 @@
+{
+  "tradeMarks": [
+    {
+      "ST13": "CR500002002000163",
+      "tmName": "NIKE",
+      "tmOffice": "CR",
+      "applicationNumber": "2002-000163",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        9
+      ],
+      "applicantName": [
+        "NIKE INNOVATE C.V."
+      ],
+      "applicationDate": "2002-01-10T12:00:00.000Z"
+    },
+    {
+      "ST13": "AR500000001754706",
+      "tmName": "NIKE",
+      "tmOffice": "AR",
+      "applicationNumber": "1754706",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        18
+      ],
+      "applicantName": [
+        "NIKE INTERNATIONAL LTD, %"
+      ],
+      "applicationDate": "1990-07-06T12:00:00.000Z"
+    },
+    {
+      "ST13": "CN500003954487416",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/CN5000039544874",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/CN5000039544874",
+      "tmName": "NIKE",
+      "tmOffice": "CN",
+      "applicationNumber": "39544874",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        16
+      ],
+      "applicantName": [
+        "耐克创新有限合伙公司 NIKE INNOVATE C.V."
+      ],
+      "applicationDate": "2019-07-10T12:00:00.000Z"
+    },
+    {
+      "ST13": "CN500001274959941",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/CN5000012749599",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/CN5000012749599",
+      "tmName": "NIKE",
+      "tmOffice": "CN",
+      "applicationNumber": "12749599",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        41
+      ],
+      "applicantName": [
+        "耐克创新有限合伙公司 NIKE INNOVATE C.V."
+      ],
+      "applicationDate": "2013-06-14T12:00:00.000Z"
+    },
+    {
+      "ST13": "EG500000000148555",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/EG500000000148555",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/EG500000000148555",
+      "tmName": "NIKE",
+      "tmOffice": "EG",
+      "applicationNumber": "EG/148555",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        14
+      ],
+      "applicantName": [
+        "نايك إنوفيت سي في"
+      ],
+      "applicationDate": "2002-01-27T12:00:00.000Z"
+    },
+    {
+      "ST13": "DE500000001122899",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/DE500000001122899",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/DE500000001122899",
+      "tmName": "NIKE",
+      "tmOffice": "DE",
+      "applicationNumber": "1122899",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        16
+      ],
+      "applicantName": [
+        "NIKE Innovate C.V."
+      ],
+      "applicationDate": "1987-12-10T12:00:00.000Z"
+    },
+    {
+      "ST13": "CO500000922573623",
+      "tmName": "NIKE",
+      "tmOffice": "CO",
+      "applicationNumber": "922573623",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        3
+      ],
+      "applicantName": [
+        "CAMPOMAR SOCIEDAD LTDA"
+      ],
+      "applicationDate": "1986-06-18T12:00:00.000Z"
+    },
+    {
+      "ST13": "DK502002002001516",
+      "tmName": "NIKE",
+      "tmOffice": "DK",
+      "applicationNumber": "VA 2002 01516",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        35
+      ],
+      "applicantName": [
+        "5mini v/Kasper E. Reimer"
+      ],
+      "applicationDate": "2002-04-15T12:00:00.000Z"
+    },
+    {
+      "ST13": "CZ500000000149595",
+      "tmName": "NIKE",
+      "tmOffice": "CZ",
+      "applicationNumber": "149595",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        32
+      ],
+      "applicantName": [
+        "SOARE SEKT a.s."
+      ],
+      "applicationDate": "1999-12-07T12:00:00.000Z"
+    },
+    {
+      "ST13": "ES500000001585812",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/ES500000001585812",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/ES500000001585812",
+      "tmName": "NIKE",
+      "tmOffice": "ES",
+      "applicationNumber": "M1585812",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        28
+      ],
+      "applicantName": [
+        "NIKE INNOVATE C.V."
+      ],
+      "applicationDate": "1990-08-22T12:00:00.000Z"
+    },
+    {
+      "ST13": "EE501994000001828",
+      "tmName": "NIKE",
+      "tmOffice": "EE",
+      "applicationNumber": "9401828",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        3
+      ],
+      "applicantName": [
+        "CAMPOMAR, S.L."
+      ],
+      "applicationDate": "1994-09-05T12:00:00.000Z"
+    },
+    {
+      "ST13": "FR500000001533030",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/FR500000001533030",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/FR500000001533030",
+      "tmName": "NIKE",
+      "tmOffice": "FR",
+      "applicationNumber": "1533030",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        18,
+        25,
+        28
+      ],
+      "applicantName": [
+        "NIKE INNOVATE C.V., Société en commandite de droit néerlandais"
+      ],
+      "applicationDate": "1989-05-26T12:00:00.000Z"
+    },
+    {
+      "ST13": "ES500000001653193",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/ES500000001653193",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/ES500000001653193",
+      "tmName": "NIKE",
+      "tmOffice": "ES",
+      "applicationNumber": "M1653193",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        18
+      ],
+      "applicantName": [
+        "NIKE INNOVATE C.V."
+      ],
+      "applicationDate": "1991-08-14T12:00:00.000Z"
+    },
+    {
+      "ST13": "CN500008124368732",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/CN5000081243687",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/CN5000081243687",
+      "tmName": "NIKE",
+      "tmOffice": "CN",
+      "applicationNumber": "81243687",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        32
+      ],
+      "applicantName": [
+        "王红超"
+      ],
+      "applicationDate": "2024-10-08T12:00:00.000Z"
+    },
+    {
+      "ST13": "DK501989989002066",
+      "tmName": "NIKE",
+      "tmOffice": "DK",
+      "applicationNumber": "VA 1989 02066",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        42
+      ],
+      "applicantName": [
+        "NIKE INNOVATE C.V., a limited partnership organized and existing under the laws of the Netherlands"
+      ],
+      "applicationDate": "1989-03-22T12:00:00.000Z"
+    },
+    {
+      "ST13": "BR500000819905607",
+      "tmName": "NIKE",
+      "tmOffice": "BR",
+      "applicationNumber": "819905607",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        35
+      ],
+      "applicantName": [
+        "Nike Innovate C.V."
+      ],
+      "applicationDate": "1997-04-30T12:00:00.000Z"
+    },
+    {
+      "ST13": "BR500000811058913",
+      "tmName": "NIKE",
+      "tmOffice": "BR",
+      "applicationNumber": "811058913",
+      "tradeMarkStatus": "Registered",
+      "applicantName": [
+        "Nike Innovate C.V."
+      ],
+      "applicationDate": "1983-01-05T12:00:00.000Z"
+    },
+    {
+      "ST13": "AU500000000451283",
+      "tmName": "NIKE",
+      "tmOffice": "AU",
+      "applicationNumber": "451283",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        3
+      ],
+      "applicantName": [
+        "Campomar, Sociedad Limitada"
+      ],
+      "applicationDate": "1986-08-29T12:00:00.000Z"
+    },
+    {
+      "ST13": "AR500000001148655",
+      "tmName": "NIKE",
+      "tmOffice": "AR",
+      "applicationNumber": "1148655",
+      "tradeMarkStatus": "Expired",
+      "niceClass": [
+        15
+      ],
+      "applicantName": [
+        "NIKE INTERNATIONAL LTD. 100,00%"
+      ],
+      "applicationDate": "1978-07-26T12:00:00.000Z"
+    },
+    {
+      "ST13": "AR500000001913091",
+      "tmName": "NIKE",
+      "tmOffice": "AR",
+      "applicationNumber": "1913091",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        18
+      ],
+      "applicantName": [
+        "NIKE INTERNATIONAL LTD. (BERMUDA) 100,00%"
+      ],
+      "applicationDate": "1994-03-18T12:00:00.000Z"
+    },
+    {
+      "ST13": "AR500000001219889",
+      "tmName": "NIKE",
+      "tmOffice": "AR",
+      "applicationNumber": "1219889",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        16
+      ],
+      "applicantName": [
+        "BRS, INC., DE 8285 S.W. NIMBUS, BEAVERTON, ESTADO DE OREGON, EE. UU. DE N.A.- %"
+      ],
+      "applicationDate": "1979-12-04T12:00:00.000Z"
+    },
+    {
+      "ST13": "CL500000000937701",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/CL500000000937701",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/CL500000000937701",
+      "tmName": "NIKE",
+      "tmOffice": "CL",
+      "applicationNumber": "937701",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        16
+      ],
+      "applicantName": [
+        "NIKE Innovate C.V."
+      ],
+      "applicationDate": "2011-01-19T12:00:00.000Z"
+    },
+    {
+      "ST13": "CL500000001080076",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/CL500000001080076",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/CL500000001080076",
+      "tmName": "NIKE",
+      "tmOffice": "CL",
+      "applicationNumber": "1080076",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        18
+      ],
+      "applicantName": [
+        "NIKE Innovate C.V."
+      ],
+      "applicationDate": "2013-10-23T12:00:00.000Z"
+    },
+    {
+      "ST13": "AR500000003107836",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/AR500000003107836",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/AR500000003107836",
+      "tmName": "NIKE",
+      "tmOffice": "AR",
+      "applicationNumber": "3107836",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        25
+      ],
+      "applicantName": [
+        "NIKE INNOVATE C.V 100,00%"
+      ],
+      "applicationDate": "2011-08-11T12:00:00.000Z"
+    },
+    {
+      "ST13": "CN500004927675903",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/CN5000049276759",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/CN5000049276759",
+      "tmName": "NIKE",
+      "tmOffice": "CN",
+      "applicationNumber": "49276759",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        3
+      ],
+      "applicantName": [
+        "耐克创新有限合伙公司 NIKE INNOVATE C.V."
+      ],
+      "applicationDate": "2020-08-27T12:00:00.000Z"
+    },
+    {
+      "ST13": "BR500000824577396",
+      "tmName": "NIKE",
+      "tmOffice": "BR",
+      "applicationNumber": "824577396",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        35
+      ],
+      "applicantName": [
+        "ORIUM LOGISTICA E SERVIÇOS LTDA-ME"
+      ],
+      "applicationDate": "2002-06-13T12:00:00.000Z"
+    },
+    {
+      "ST13": "AU500000000664150",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/AU500000000664150",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/AU500000000664150",
+      "tmName": "NIKE",
+      "tmOffice": "AU",
+      "applicationNumber": "664150",
+      "tradeMarkStatus": "Ended",
+      "niceClass": [
+        29
+      ],
+      "applicantName": [
+        "Nike International Limited a Bermuda corporation"
+      ],
+      "applicationDate": "1995-06-16T12:00:00.000Z"
+    },
+    {
+      "ST13": "BR500000811058891",
+      "tmName": "NIKE",
+      "tmOffice": "BR",
+      "applicationNumber": "811058891",
+      "tradeMarkStatus": "Registered",
+      "applicantName": [
+        "Nike Innovate C.V."
+      ],
+      "applicationDate": "1982-01-05T12:00:00.000Z"
+    },
+    {
+      "ST13": "AU500000000714075",
+      "tmName": "NIKE",
+      "tmOffice": "AU",
+      "applicationNumber": "714075",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        14,
+        9
+      ],
+      "applicantName": [
+        "Nike Innovate C.V."
+      ],
+      "applicationDate": "1996-07-30T12:00:00.000Z"
+    },
+    {
+      "ST13": "AU500000000503360",
+      "markImageURI": "https://www.tmdn.org/tmview/api/trademark/thumbnail/AU500000000503360",
+      "detailImageURI": "https://www.tmdn.org/tmview/api/trademark/image/AU500000000503360",
+      "tmName": "NIKE",
+      "tmOffice": "AU",
+      "applicationNumber": "503360",
+      "tradeMarkStatus": "Registered",
+      "niceClass": [
+        42
+      ],
+      "applicantName": [
+        "Nike Innovate C.V."
+      ],
+      "applicationDate": "1989-01-20T12:00:00.000Z"
+    }
+  ],
+  "page": 1,
+  "totalPages": 533,
+  "totalResults": 15989
+}
